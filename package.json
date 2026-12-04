@@ -26,9 +26,9 @@
   },
   "homepage": "https://github.com/IonicaBizau/animato.js#readme",
   "dependencies": {
+    "ship-release": "^6.0.1",
     "typpy": "^2.3.3"
   },
-  "devDependencies": {},
   "blah": {
     "h_img": "http://i.imgur.com/e1NrEcY.png"
   },
